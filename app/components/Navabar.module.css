@@ -1,0 +1,44 @@
+.Navbar{
+    width: 100vw;
+    height: auto;
+    background-color: #FDF7FF;
+    display: flex;
+    justify-content: space-between;
+align-items: center;
+    padding: 1em 5em;
+}
+.leftCont span{
+    font-size: 3em;
+    font-weight: 700;
+    color: #4F378A;
+    cursor: pointer;
+}
+.rightCont{
+    display: flex;
+    gap: 4em;
+    padding-right: 1em;
+}
+.rightCont span{
+    cursor: pointer;
+    font-size: 1.2em;
+    font-weight: 500;
+    color: #494551;
+}   
+.rightCont span:hover{
+
+    color: #4F378A;
+    transform: scale(1.05);
+    transition: all 0.2s ease-in-out;
+}
+@media (max-width: 768px) {
+    .leftCont span{
+        font-size: 2em;
+    }
+  .rightCont span{
+    display: none;
+  }
+  .Navbar{
+    padding: 1em 2em;
+  }
+}
+
