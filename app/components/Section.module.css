@@ -1,0 +1,126 @@
+.section{
+    background-color: #FF6B00;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 3em;
+    padding: 5em 3em;
+
+}
+.content{
+    display: flex;
+    justify-content: space-between;
+    padding: 3em 4em;
+    align-items: center;
+    gap: 2em;
+}
+.content span{
+    color: #000;
+    font-size: 2.75em;
+    font-weight: bold;
+}
+.content div{
+    height: fit-content;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff;
+    color: #63597C;
+    padding: 1em 2em;
+    border-radius: 0.5em;
+    font-size: 1.75em;
+    font-weight: bold;
+}
+
+.grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1em;
+}
+.boxes{
+    display: flex;
+    flex-direction: column;
+    gap: 0.25em;
+    padding: 2em 1.25em;
+    border-radius: 1em;
+    background-color: #F2ECF4;
+    height: auto;
+}
+.grid span{
+    font-size: 2em;
+    font-weight: bold;
+    color: #4F378A;
+}
+
+.first{
+   width: 2em;
+    height: 2em;
+    background-color: #4F378A;
+    color: #fff;
+    font-size: 1.75em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.5em;
+    border-radius: 0.6em;
+}
+.second{
+   width: 2em;
+    height: 2em;
+    background-color: #E1D4FD;
+    color: #645A7D;
+    font-size: 1.75em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.5em;
+    border-radius: 0.6em;
+}
+.third{
+   width: 2em;
+    height: 2em;
+    background-color: #C9A74D;
+    color: #503D00;
+    font-size: 1.75em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.5em;
+    border-radius: 0.6em;
+}
+.fourth{
+   width: 2em;
+    height: 2em;
+    background-color: #FFDAD6;
+    color: #93000A;
+    font-size: 1.75em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.5em;
+    border-radius: 0.6em;
+}
+.fifth{
+   width: 2em;
+    height: 2em;
+    background-color: #E9DDFF;
+    color: #22005D;
+    font-size: 1.75em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.5em;
+    border-radius: 0.6em;
+}
+.sixth{
+   width: 2em;
+    height: 2em;
+    background-color: #E6E0E9;
+    color: #494551;
+    font-size: 1.75em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.5em;
+    border-radius: 0.6em;
+}
