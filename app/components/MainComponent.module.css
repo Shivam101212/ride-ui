@@ -72,4 +72,10 @@
     color: black;
     padding: 1em 2em;
     margin-left: 3em;
+    
+}
+.findButton span{
+    font-size: 1.25em;
+    font-weight: 700;
+    cursor: pointer;
 }
